@@ -28,6 +28,53 @@
 
 **Very important: when modifying the edict_s struct for any reason, do NOT modify anything above this line as the server expects the fields in the exact order it is written out above. Any modification of the above, for any reason, will most likely require a custom built client/server.**
 
+| Internal name | Type | Description |
+| --- | --- | --- |
+| movetype | int | TBA |
+| flags | int | TBA |
+| model | char | TBA. md2? |
+| freetime | float | TBA |
+| message | char | Used mostly by triggers to print to the center of the screen. |
+| classname | char | TBA |
+| spawnflags | int | Binary flags that affect the behavior (or even appearance) of an entity, usually on spawn |
+| timestamp | float | TBA |
+| angle | float | TBA |
+| target | char | the targetname of any entities the ent will use |
+| targetname | char | a specific identifier for any ent to find and use |
+| killtarget | char | like target, but activates upon ent being killed (for instance, this can be used to chain multiple monsters to a trigger_counter) |
+| team | char | if ent is used, activates all other ents with the same teamname - this can be used for doors that are made of multiple brushes, for instance |
+| pathtarget | char | mostly used for func_trains and path_corners - when a train hits a path_corner, it will activate its pathtarget, if one exists |
+| deathtarget | char | TBA |
+| combattarget | char | TBA |
+| target_ent | edict_t | TBA |
+| speed | float | TBA |
+| accel | float | TBA |
+| decel | float | TBA |
+| movedir | vec3_t | TBA |
+| pos1 | vec3_t | TBA |
+| pos2 | vec3_t | TBA |
+| velocity | vec3_t | TBA |
+| avelocity | vec3_t | TBA |
+| mass | int | TBA |
+| air_finished | float | TBA |
+| gravity | float | per-ent gravity - "use for lowgrav artifact, flares" |
+| goalentity | edict_t | TBA |
+| movetarget | edict_t | TBA |
+| yaw_speed | float | TBA |
+| ideal_yaw | float | TBA |
+| nextthink | float | TBA |
+| prethink | void | TBA |
+| think | void | TBA |
+| blocked | void | TBA |
+| touch | void | TBA |
+| use | void | TBA |
+| pain | void | TBA |
+| die | void | TBA |
+| touch_debounce_time | float | TBA |
+| pain_debounce_time | float | TBA |
+| damage_debounce_time | float | TBA |
+| fly_sound_debounce_time | float | TBA |
+| last_move_time | float | TBA |
 
 ### Edict flags
 
