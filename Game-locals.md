@@ -75,6 +75,110 @@
 | damage_debounce_time | float | TBA |
 | fly_sound_debounce_time | float | TBA |
 | last_move_time | float | TBA |
+| health | int | Self-explanatory. |
+| max_health | int | Maximum health limit allowed for this ent. |
+| gib_health | int | When reaching below this number, the ent gibs. |
+| deadflag | int | TBA |
+| show_hostile | qboolean | TBA |
+| powerarmor_time | float | TBA |
+| map | char | TBA |
+| viewheight | int | "height above origin where eyesight is determined"
+| takedamage | int | TBA |
+| dmg | int | TBA |
+| radius_dmg | int | TBA |
+| sounds | int | TBA |
+| count | int | TBA |
+| chain | edict_t | TBA |
+| enemy | edict_t | TBA |
+| oldenemy | edict_t | TBA |
+| activator | edict_t | TBA |
+| groundentity | edict_t | TBA |
+| count | int | TBA |
+| teamchain | edict_t | TBA |
+| teammaster | edict_t | TBA |
+| mynoise | edict_t | TBA |
+| mynoise2 | edict_t | TBA |
+| noise_index | int | TBA |
+| noise_index2 | int | TBA |
+| volume | float | TBA |
+| attenuation | float | TBA |
+| wait | float | TBA |
+| delay | float | TBA |
+| random | float | TBA |
+| teleport_time | float | TBA |
+| watertype | int | TBA |
+| waterlevel | int | TBA |
+| move_origin | vec3_t | TBA |
+| move_angles | vec3_t | TBA |
+| light_level | int | TBA |
+| style | int | TBA |
+| item | gitem_t | TBA |
+| moveinfo | moveinfo_t | TBA |
+| monsterinfo | monsterinfo_t | TBA |
+
+### gclient_s
+
+| Internal name | Type | Description |
+| --- | --- | --- |
+| ps | player_state_t | TBA |
+| ping | int | TBA |
+| pers | client_persistant_t | TBA |
+| resp | client_respawn_t | TBA |
+| old_pmove | pmove_state_t | TBA |
+| showscores | qboolean | TBA | 
+| showinventory | qboolean | TBA | 
+| showhelp | qboolean | TBA | 
+| showhelpicon | qboolean | TBA | 
+| ammo_index | int | TBA |
+| buttons | int | TBA |
+| old_buttons | int | TBA |
+| latched_buttons | int | TBA |
+| weapon_thunk | qboolean | TBA |
+| newweapon | gitem_t | TBA |
+| damage_armor | int | damage absorbed by armor |
+| damage_parmor | int | damage absorbed by power armor |
+| damage_blood | int | damage taken out of health |
+| damage_knockback | int | impact damage |
+| damage_from | vec3_t | origin for vector calculation |
+| killer_yaw | float | when dead, look at killer |
+| weaponstate | weaponstate_t | TBA |
+| kick_angles | vec3_t | TBA |
+| kick_origin | vec3_t | TBA |
+| v_dmg_roll | float | damage kicks |
+| v_dmg_pitch | float | damage kicks |
+| v_dmg_time | float | damage kicks |
+| fall_time | float | for view drop on fall |
+| fall_value | float | for view drop on fall |
+| damage_alpha | float | TBA |
+| bonus_alpha | float | TBA |
+| damage_blend | vec3_t | TBA |
+| v_angle | vec3_t | aiming direction |
+| bobtime | float | so off-ground doesn't change it |
+| oldviewangles | vec3_t | TBA |
+| oldvelocity | vec3_t | TBA |
+| next_drown_time | float | TBA |
+| old_waterlevel | int | TBA |
+| breather_sound | int | TBA |
+| machinegun_shots | int | "for weapon raising" |
+| anim_end | int | TBA |
+| anim_priority | int | TBA |
+| anim_duck | qboolean | TBA |
+| anim_run | qboolean | TBA |
+| quad_framenum | float | TBA |
+| invincible_framenum | float | TBA |
+| breather_framenum | float | TBA |
+| enviro_framenum | float | TBA |
+| grenade_blew_up | qboolean | TBA |
+| grenade_time | float | TBA |
+| silencer_shots | int | TBA |
+| weapon_sound | int | TBA |
+| pickup_msg_time | float | TBA |
+| flood_locktill | float | locked from talking |
+| flood_when[10] | float | when messages were said |
+| flood_whenhead | int | head pointer for when said |
+| respawn_time | float | can respawn when time > this |
+| chase_target | edict_t | player we are chasing |
+| qboolean | update_chase | "need to update chase info?"
 
 ### Edict flags
 
