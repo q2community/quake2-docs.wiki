@@ -186,11 +186,11 @@
 | --- | --- | --- |
 | userinfo | char | TBA |
 | netname | char | TBA |
-| hand | int | TBA |
-| connected | qboolean | TBA |
-| health | int | TBA |
-| max_health | int | TBA |
-| savedFlags | int | TBA |
+| hand | int | Whether the client is playing left, right, or center handed. |
+| connected | qboolean | Whether the client is connected to the game or not |
+| health | int | Client's health level. |
+| max_health | int | Client's maximum health level. |
+| savedFlags | int | Flags that are saved across levels. |
 | selected_item | int | TBA |
 | inventory[MAX_ITEMS] | int | MAX_ITEMS is equal to 256 |
 | max_bullets | int | Self-explanatory |
@@ -205,17 +205,17 @@
 | score | int | for calculating total unit score in coop games |
 | game_helpchanged | int | TBA |
 | helpchanged | int | TBA |
-| spectator | qboolean | client is a spectator |
+| spectator | qboolean | Whether or not the client is a spectator |
 
 ### client_respawn_t
 
 | Internal name | Type | Description |
 | --- | --- | --- |
-| coop_respawn | client_persistant_t | what to set client->pers to on a respawn |
-| enterframe | int | level.framenum the client entered the game |
-| score | int | frags, etc |
+| coop_respawn | client_persistant_t | What to set client->pers to on a respawn |
+| enterframe | int | The level.framenum that the client joined the game. Only really used for scoreboards and playerlists. |
+| score | int | Amount of frags per game. |
 | vec3_t | cmd_angles | angles sent over in the last command |
-| spectator | qboolean | client is a spectator |
+| spectator | qboolean | Whether or not the client is a spectator |
 
 ### Edict flags
 
