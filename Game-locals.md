@@ -178,7 +178,44 @@
 | flood_whenhead | int | head pointer for when said |
 | respawn_time | float | can respawn when time > this |
 | chase_target | edict_t | player we are chasing |
-| qboolean | update_chase | "need to update chase info?"
+| qboolean | update_chase | "need to update chase info?" |
+
+### client_persistant_t
+
+| Internal name | Type | Description |
+| --- | --- | --- |
+| userinfo | char | TBA |
+| netname | char | TBA |
+| hand | int | TBA |
+| connected | qboolean | TBA |
+| health | int | TBA |
+| max_health | int | TBA |
+| savedFlags | int | TBA |
+| selected_item | int | TBA |
+| inventory[MAX_ITEMS] | int | MAX_ITEMS is equal to 256 |
+| max_bullets | int | Self-explanatory |
+| max_shells | int | Self-explanatory |
+| max_rockets | int | Self-explanatory |
+| max_grenades | int | Self-explanatory |
+| max_cells | int | Self-explanatory |
+| max_slugs | int | Self-explanatory |
+| weapon | gitem_t | Current weapon |
+| lastweapon | gitem_t | Previously carried weapon |
+| power_cubes | int | Amount of power cubes carried |
+| score | int | for calculating total unit score in coop games |
+| game_helpchanged | int | TBA |
+| helpchanged | int | TBA |
+| spectator | qboolean | client is a spectator |
+
+### client_respawn_t
+
+| Internal name | Type | Description |
+| --- | --- | --- |
+| coop_respawn | client_persistant_t | what to set client->pers to on a respawn |
+| enterframe | int | level.framenum the client entered the game |
+| score | int | frags, etc |
+| vec3_t | cmd_angles | angles sent over in the last command |
+| spectator | qboolean | client is a spectator |
 
 ### Edict flags
 
