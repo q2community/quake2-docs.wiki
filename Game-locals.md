@@ -217,9 +217,9 @@
 | vec3_t | cmd_angles | angles sent over in the last command |
 | spectator | qboolean | Whether or not the client is a spectator |
 
-### Edict flags
+## Edict flags
 
-#### State flags
+### State flags
 
 | Internal name | Description |
 | --- | --- |
@@ -237,7 +237,7 @@
 | **FL_NO_KNOCKBACK** | |
 | **FL_POWER_ARMOR** | |
 | **FL_RESPAWN** | |
-#### Spawnflags
+### Spawnflags
 | Internal name | Description |
 | --- | --- |
 | **SPAWNFLAG_NOT_EASY** | do not spawn in Easy skill |
